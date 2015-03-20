@@ -1,0 +1,1 @@
+El conjunto de instrucciones sobre cómo establecer todo a punto para tener las herramientas de desarrollo con las configuraciones del proyecto.
