@@ -9,7 +9,8 @@ El repositorio principal de Aponwao se encuentra alojado en [GitHub](https://git
 
 Dado que se asegura la mantenibilidad del proyecto en distintos lenguajes/plataformas, sus ramas se mantendrán de la siguiente forma:
 
-`master/
+`
+master/
 
 └── LENGUAJE/
 
@@ -19,11 +20,13 @@ Dado que se asegura la mantenibilidad del proyecto en distintos lenguajes/plataf
 
     └── master
 
-        └── hotfix/<nombre_de_correccion>`
+        └── hotfix/<nombre_de_correccion>
+`
 
 Por ejemplo:
 
-`master/
+`
+master/
 
 └── Java
 
@@ -33,16 +36,19 @@ Por ejemplo:
 
     └── master
 
-        └── hotfix/imagen_distorcionada`
+        └── hotfix/imagen_distorcionada
+`
 
 De esta forma, al hacer un `git branch -r` podríamos observar algo como:
-`master/java
+`
+master/java
 
 master/hotfix/imagen_distorcionada
 
 develop/java
 
-develop/feature/soporte_tarjetas`
+develop/feature/soporte_tarjetas
+`
 
 ### Ramas
 Para entender un poco el flujo del código, se explicará desde los hijos hacia los padres:
