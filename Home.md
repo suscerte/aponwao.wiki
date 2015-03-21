@@ -11,15 +11,10 @@ Dado que se asegura la mantenibilidad del proyecto en distintos lenguajes/plataf
 
 `
 master/
-
 └── LENGUAJE/
-
     ├── develop
-
     │   └── feature/<nombre_de_funcionalidad>
-
     └── master
-
         └── hotfix/<nombre_de_correccion>
 `
 
@@ -27,26 +22,18 @@ Por ejemplo:
 
 `
 master/
-
 └── Java
-
     ├── develop
-
     │   └── feature/soporte_tarjetas
-
     └── master
-
         └── hotfix/imagen_distorcionada
 `
 
 De esta forma, al hacer un `git branch -r` podríamos observar algo como:
 `
 master/java
-
 master/hotfix/imagen_distorcionada
-
 develop/java
-
 develop/feature/soporte_tarjetas
 `
 
